@@ -1,0 +1,115 @@
+{
+  "id": "b737-max8",
+  "name": "Asobo Boeing 737 MAX 8",
+  "title_prefixes": [
+    "Boeing 737 MAX 8",
+    "Asobo Boeing 737 MAX",
+    "Asobo 737 MAX",
+    "Boeing 737 Max",
+    "Asobo_B737Max8"
+  ],
+  "experimental": true,
+  "knobs": [
+    {
+      "name": "Heading",
+      "cc": 1,
+      "up": {
+        "event": "HEADING_BUG_INC"
+      },
+      "down": {
+        "event": "HEADING_BUG_DEC"
+      }
+    },
+    {
+      "name": "Altitude",
+      "cc": 2,
+      "up": {
+        "event": "AP_ALT_VAR_INC",
+        "value": 100
+      },
+      "down": {
+        "event": "AP_ALT_VAR_DEC",
+        "value": 100
+      }
+    },
+    {
+      "name": "Vertical speed",
+      "cc": 3,
+      "up": {
+        "event": "AP_VS_VAR_INC"
+      },
+      "down": {
+        "event": "AP_VS_VAR_DEC"
+      }
+    },
+    {
+      "name": "Airspeed",
+      "cc": 4,
+      "up": {
+        "event": "AP_SPD_VAR_INC"
+      },
+      "down": {
+        "event": "AP_SPD_VAR_DEC"
+      }
+    }
+  ],
+  "buttons": [
+    {
+      "name": "AP engage/disconnect",
+      "note": 8,
+      "command": {
+        "event": "AUTOPILOT_ON"
+      },
+      "led": 0,
+      "state": "AUTOPILOT MASTER",
+      "off_command": {
+        "event": "AUTOPILOT_OFF"
+      }
+    },
+    {
+      "name": "HDG SEL",
+      "note": 9,
+      "command": {
+        "event": "AP_HDG_HOLD_ON"
+      },
+      "led": 1,
+      "state": "AUTOPILOT HEADING LOCK"
+    },
+    {
+      "name": "ALT HOLD",
+      "note": 10,
+      "command": {
+        "event": "AP_ALT_HOLD"
+      },
+      "led": 2,
+      "state": "AUTOPILOT ALTITUDE LOCK"
+    },
+    {
+      "name": "V/S",
+      "note": 11,
+      "command": {
+        "event": "AP_VS_HOLD"
+      },
+      "led": 3,
+      "state": "AUTOPILOT VERTICAL HOLD"
+    },
+    {
+      "name": "FLCH/LVL CHG",
+      "note": 12,
+      "command": {
+        "event": "FLIGHT_LEVEL_CHANGE"
+      },
+      "led": 4,
+      "state": "AUTOPILOT FLIGHT LEVEL CHANGE"
+    },
+    {
+      "name": "APP",
+      "note": 14,
+      "command": {
+        "event": "AP_APR_HOLD"
+      },
+      "led": 6,
+      "state": "AUTOPILOT APPROACH HOLD"
+    }
+  ]
+}

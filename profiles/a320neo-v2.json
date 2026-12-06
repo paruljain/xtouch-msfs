@@ -1,0 +1,87 @@
+{
+  "id": "a320neo-v2",
+  "name": "iniBuilds Airbus A320neo V2",
+  "title_prefixes": [
+    "Airbus A320neo V2",
+    "iniBuilds A320neo",
+    "Airbus A320neo iniBuilds",
+    "microsoft-aircraft-a320neo"
+  ],
+  "experimental": true,
+  "knobs": [
+    {
+      "name": "Heading",
+      "cc": 1,
+      "up": {
+        "event": "HEADING_BUG_INC"
+      },
+      "down": {
+        "event": "HEADING_BUG_DEC"
+      }
+    },
+    {
+      "name": "Altitude",
+      "cc": 2,
+      "up": {
+        "event": "AP_ALT_VAR_INC",
+        "value": 100
+      },
+      "down": {
+        "event": "AP_ALT_VAR_DEC",
+        "value": 100
+      }
+    },
+    {
+      "name": "Vertical speed",
+      "cc": 3,
+      "up": {
+        "event": "AP_VS_VAR_INC"
+      },
+      "down": {
+        "event": "AP_VS_VAR_DEC"
+      }
+    },
+    {
+      "name": "Airspeed",
+      "cc": 4,
+      "up": {
+        "event": "AP_SPD_VAR_INC"
+      },
+      "down": {
+        "event": "AP_SPD_VAR_DEC"
+      }
+    }
+  ],
+  "buttons": [
+    {
+      "name": "AP engage/disconnect",
+      "note": 8,
+      "command": {
+        "event": "AUTOPILOT_ON"
+      },
+      "led": 0,
+      "state": "AUTOPILOT MASTER",
+      "off_command": {
+        "event": "AUTOPILOT_OFF"
+      }
+    },
+    {
+      "name": "V/S",
+      "note": 11,
+      "command": {
+        "event": "AP_VS_HOLD"
+      },
+      "led": 3,
+      "state": "AUTOPILOT VERTICAL HOLD"
+    },
+    {
+      "name": "APPR",
+      "note": 14,
+      "command": {
+        "event": "AP_APR_HOLD"
+      },
+      "led": 6,
+      "state": "AUTOPILOT APPROACH HOLD"
+    }
+  ]
+}

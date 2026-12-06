@@ -1,0 +1,137 @@
+{
+  "id": "c172-g1000",
+  "name": "Cessna 172 Skyhawk G1000",
+  "title_prefixes": [
+    "Cessna Skyhawk G1000",
+    "Cessna 172 Skyhawk G1000",
+    "Cessna 172 Skyhawk (G1000)",
+    "Asobo C172SP AS1000"
+  ],
+  "knobs": [
+    {
+      "name": "Heading",
+      "cc": 1,
+      "up": {
+        "event": "HEADING_BUG_INC"
+      },
+      "down": {
+        "event": "HEADING_BUG_DEC"
+      }
+    },
+    {
+      "name": "Altitude",
+      "cc": 2,
+      "up": {
+        "event": "AP_ALT_VAR_INC",
+        "value": 100
+      },
+      "down": {
+        "event": "AP_ALT_VAR_DEC",
+        "value": 100
+      },
+      "coarse": 1000,
+      "readback": "AUTOPILOT ALTITUDE LOCK VAR:1"
+    },
+    {
+      "name": "Vertical speed",
+      "cc": 3,
+      "up": {
+        "event": "AP_VS_VAR_INC"
+      },
+      "down": {
+        "event": "AP_VS_VAR_DEC"
+      }
+    },
+    {
+      "name": "Airspeed",
+      "cc": 4,
+      "up": {
+        "event": "AP_SPD_VAR_INC"
+      },
+      "down": {
+        "event": "AP_SPD_VAR_DEC"
+      }
+    }
+  ],
+  "buttons": [
+    {
+      "name": "AP",
+      "note": 8,
+      "command": {
+        "event": "AP_MASTER"
+      },
+      "led": 0,
+      "state": "AUTOPILOT MASTER"
+    },
+    {
+      "name": "HDG",
+      "note": 9,
+      "command": {
+        "event": "AP_HDG_HOLD"
+      },
+      "led": 1,
+      "state": "AUTOPILOT HEADING LOCK"
+    },
+    {
+      "name": "ALT",
+      "note": 10,
+      "command": {
+        "event": "AP_ALT_HOLD"
+      },
+      "led": 2,
+      "state": "AUTOPILOT ALTITUDE LOCK"
+    },
+    {
+      "name": "VS",
+      "note": 11,
+      "command": {
+        "event": "AP_VS_HOLD"
+      },
+      "led": 3,
+      "state": "AUTOPILOT VERTICAL HOLD"
+    },
+    {
+      "name": "FLC",
+      "note": 12,
+      "command": {
+        "event": "FLIGHT_LEVEL_CHANGE"
+      },
+      "led": 4,
+      "state": "AUTOPILOT FLIGHT LEVEL CHANGE"
+    },
+    {
+      "name": "NAV",
+      "note": 13,
+      "command": {
+        "event": "AP_NAV1_HOLD"
+      },
+      "led": 5,
+      "state": "AUTOPILOT NAV1 LOCK"
+    },
+    {
+      "name": "APR",
+      "note": 14,
+      "command": {
+        "event": "AP_APR_HOLD"
+      },
+      "led": 6,
+      "state": "AUTOPILOT APPROACH HOLD"
+    },
+    {
+      "name": "Sync heading",
+      "note": 0,
+      "command": {
+        "event": "HEADING_BUG_SET"
+      },
+      "action": "magnetic-heading"
+    },
+    {
+      "name": "Fine/coarse altitude",
+      "note": 1,
+      "command": {
+        "event": ""
+      },
+      "action": "altitude-step"
+    }
+  ]
+}
